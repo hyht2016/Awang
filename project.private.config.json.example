@@ -1,6 +1,6 @@
 {
   "libVersion": "3.15.0",
-  "projectname": "awang-ledger",
+  "projectname": "awang",
   "setting": {
     "urlCheck": false,
     "coverView": true,
