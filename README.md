@@ -8,7 +8,7 @@
 
 ## Overview
 
-本仓库为「阿旺记账」的设计文档、微信小程序骨架（`scaffold/`）与可部署后端（`backend/`）。需求说明见仓库内《记账小程序项目需求.txt》。**公开版本已脱敏**：无真实 AppID、服务器地址或密钥，导入后需自行配置环境。
+本仓库为「阿旺记账」的设计文档、微信小程序骨架（`scaffold/`）与可部署后端（`backend/`）。需求说明见仓库内 **`需求描述`** 文件。**公开版本已脱敏**：无真实 AppID、服务器地址或密钥，导入后需自行配置环境。
 
 ## Table of contents
 
@@ -50,8 +50,7 @@
 ├── project.private.config.json.example
 ├── README.md
 ├── LICENSE
-├── 记账小程序项目需求.txt
-└── 注册登录参考代码.txt
+└── 需求描述
 ```
 
 ## Quick start
