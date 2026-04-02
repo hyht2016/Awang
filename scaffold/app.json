@@ -1,0 +1,51 @@
+{
+  "pages": [
+    "pages/ledger/index",
+    "pages/stats/index",
+    "pages/charts/index",
+    "pages/profile/index",
+    "pages/categories/index",
+    "pages/categories/list",
+    "pages/accounts/index",
+    "pages/record/index",
+    "pages/transfer/index",
+    "pages/login/index",
+    "pages/agreement/index",
+    "pages/entries/index"
+  ],
+  "tabBar": {
+    "color": "#666666",
+    "selectedColor": "#2f6fed",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/ledger/index",
+        "text": "首页",
+        "iconPath": "images/tabbar/tabbar-home.png",
+        "selectedIconPath": "images/tabbar/tabbar-home-selected.png"
+      },
+      {
+        "pagePath": "pages/stats/index",
+        "text": "统计",
+        "iconPath": "images/tabbar/tabbar-stats.png",
+        "selectedIconPath": "images/tabbar/tabbar-stats-selected.png"
+      },
+      {
+        "pagePath": "pages/profile/index",
+        "text": "我的",
+        "iconPath": "images/tabbar/tabbar-profile.png",
+        "selectedIconPath": "images/tabbar/tabbar-profile-selected.png"
+      }
+    ]
+  },
+  "window": {
+    "navigationBarTitleText": "阿旺记账",
+    "navigationBarBackgroundColor": "#ffffff",
+    "backgroundTextStyle": "light",
+    "navigationBarTextStyle": "black"
+  },
+  "lazyCodeLoading": "requiredComponents",
+  "sitemapLocation": "sitemap.json",
+  "style": "v2"
+}

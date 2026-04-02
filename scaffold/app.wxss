@@ -1,0 +1,2 @@
+page { background: #f7f8fa; color: #111; }
+button[type="primary"] { background: #2f6fed; }

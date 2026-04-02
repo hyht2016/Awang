@@ -1,0 +1,42 @@
+# 微信小程序
+project.private.config.json
+
+# 敏感配置文件（包含API密钥）
+scaffold/services/security.js
+**/security.js
+**/*secret*.js
+**/*key*.js
+
+# 环境变量
+.env
+.env.local
+.env.*.local
+
+# 日志文件
+*.log
+npm-debug.log*
+
+# 依赖目录
+node_modules/
+
+# 构建输出
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 操作系统
+.DS_Store
+Thumbs.db
+
+# 临时文件
+*.tmp
+*.temp
+
+# 后端持久化数据（用户与记账数据，不提交到仓库）
+backend/data/
