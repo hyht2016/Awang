@@ -39,15 +39,19 @@
 
 ## Repository layout
 
+仓库根目录即本目录（含 `project.config.json`），不再套一层子文件夹。
+
 ```
-awang-ledger/
+.
 ├── backend/           # Express API（登录、同步等）
 ├── docs/              # 架构、API、部署与产品设计文档
 ├── scaffold/          # 小程序入口与基础配置（miniprogramRoot）
 ├── project.config.json
 ├── project.private.config.json.example
 ├── README.md
-└── 记账小程序项目需求.txt
+├── LICENSE
+├── 记账小程序项目需求.txt
+└── 注册登录参考代码.txt
 ```
 
 ## Quick start
@@ -55,7 +59,7 @@ awang-ledger/
 ### 微信小程序
 
 1. 安装 [微信开发者工具](https://developers.weixin.qq.com/miniprogram/dev/devtools/download.html)。
-2. 导入本目录为项目；根目录选择 **`awang-ledger`**（含 `project.config.json` 的文件夹）。
+2. 导入本仓库**根目录**为项目（选择包含 `project.config.json` 的这一层文件夹）。
 3. 在「详情」中将 AppID 改为你自己小程序的 AppID（仓库默认为占位 `touristappid`）。
 4. 可选：复制 `project.private.config.json.example` 为 `project.private.config.json` 并按需调整本地编译选项。
 
